@@ -1,0 +1,8 @@
+{
+  "name": "AI Prescription Verifier",
+  "description": "An AI-powered system that analyzes medical prescriptions to detect drug interactions, recommend age-specific dosages, and suggest safer alternatives using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
